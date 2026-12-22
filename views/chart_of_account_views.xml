@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- 1. Form View مبسط وواضح لقيد اليومية مع جدول السطور -->
+    <record id="view_vintraxo_journal_entry_form" model="ir.ui.view">
+        <field name="name">vintraxo.journal.entry.form</field>
+        <field name="model">account.move</field>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <form string="Journal Entry">
+                <header>
+                    <button name="action_post" string="Post" type="object"
+                            class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="button_draft" string="Reset to Draft" type="object"
+                            invisible="state != 'posted'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,posted"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1" placeholder="Draft Entry"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="journal_id" required="1"/>
+                            <field name="date" required="1"/>
+                            <field name="move_type" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="ref"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Journal Items" name="journal_items">
+                            <field name="line_ids" context="{'default_move_type': move_type}">
+                                <list string="Journal Items" editable="bottom">
+                                    <field name="account_id" required="1"/>
+                                    <field name="partner_id"/>
+                                    <field name="name"/>
+                                    <field name="analytic_distribution"
+                                           widget="analytic_distribution"
+                                           options="{'account_field': 'account_id'}"
+                                           groups="analytic.group_analytic_accounting"
+                                           optional="show"/>
+                                    <field name="tax_ids"
+                                           widget="autosave_many2many_tags"
+                                           domain="[('type_tax_use', '=?', parent.invoice_filter_type_domain), ('company_id', 'parent_of', parent.company_id), ('country_id', '=', parent.tax_country_id)]"
+                                           context="{'append_type_to_tax_name': not parent.invoice_filter_type_domain, 'active_test': True}"
+                                           options="{'no_create': True}"
+                                           force_save="1"
+                                           optional="show"/>
+                                    <field name="date_maturity" optional="hide"/>
+                                    <field name="currency_id"
+                                           groups="base.group_multi_currency"
+                                           optional="hide"/>
+                                    <field name="amount_currency"
+                                           groups="base.group_multi_currency"
+                                           optional="hide"/>
+                                    <field name="debit" sum="Total Debit"/>
+                                    <field name="credit" sum="Total Credit"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- 2. أكشنات الحسابات -->
+    <record id="action_vintraxo_new_account" model="ir.actions.act_window">
+        <field name="name">New Account</field>
+        <field name="res_model">account.account</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <record id="action_vintraxo_import_accounts" model="ir.actions.client">
+        <field name="name">Import Accounts</field>
+        <field name="tag">import</field>
+        <field name="params" eval="{'model': 'account.account'}"/>
+    </record>
+
+    <!-- 3. أكشن قيود اليومية وربطه بـ Form View المخصص -->
+    <record id="action_vintraxo_journal_entries" model="ir.actions.act_window">
+        <field name="name">Journal Entries</field>
+        <field name="res_model">account.move</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('move_type', '=', 'entry')]</field>
+        <field name="context">{'default_move_type': 'entry'}</field>
+    </record>
+
+    <record id="action_vintraxo_journal_entries_view_form" model="ir.actions.act_window.view">
+        <field name="sequence" eval="20"/>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_vintraxo_journal_entry_form"/>
+        <field name="act_window_id" ref="action_vintraxo_journal_entries"/>
+    </record>
+
+    <!-- 4. أكشن بنود القيود -->
+    <record id="action_vintraxo_journal_items" model="ir.actions.act_window">
+        <field name="name">Journal Items</field>
+        <field name="res_model">account.move.line</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- 5. القوائم والدروب بوتن -->
+    <menuitem id="menu_vintraxo_accounting_root"
+              name="VintraXo Accounting"
+              web_icon="account,static/description/icon.png"
+              sequence="50"/>
+
+    <menuitem id="menu_vintraxo_accounts_dropdown"
+              name="Accounts"
+              parent="menu_vintraxo_accounting_root"
+              sequence="10"/>
+
+    <menuitem id="menu_vintraxo_chart_of_accounts"
+              name="Chart of Accounts"
+              parent="menu_vintraxo_accounts_dropdown"
+              action="account.action_account_form"
+              sequence="10"/>
+
+    <menuitem id="menu_vintraxo_new_account"
+              name="New Account"
+              parent="menu_vintraxo_accounts_dropdown"
+              action="action_vintraxo_new_account"
+              sequence="20"/>
+
+    <menuitem id="menu_vintraxo_import_accounts"
+              name="Import Accounts"
+              parent="menu_vintraxo_accounts_dropdown"
+              action="action_vintraxo_import_accounts"
+              sequence="30"/>
+
+    <menuitem id="menu_vintraxo_customers_dropdown"
+              name="Customers"
+              parent="menu_vintraxo_accounting_root"
+              sequence="15"
+              groups="account.group_account_readonly,account.group_account_invoice"/>
+    <menuitem id="menu_vintraxo_customer_invoices"
+              name="Invoices"
+              parent="menu_vintraxo_customers_dropdown"
+              action="account.action_move_out_invoice"
+              sequence="10"/>
+    <menuitem id="menu_vintraxo_customer_credit_notes"
+              name="Credit Notes"
+              parent="menu_vintraxo_customers_dropdown"
+              action="account.action_move_out_refund_type"
+              sequence="20"/>
+    <menuitem id="menu_vintraxo_customer_payments"
+              name="Payments"
+              parent="menu_vintraxo_customers_dropdown"
+              action="account.action_account_payments"
+              sequence="30"/>
+
+    <menuitem id="menu_vintraxo_vendors_dropdown"
+              name="Vendors"
+              parent="menu_vintraxo_accounting_root"
+              sequence="16"
+              groups="account.group_account_readonly,account.group_account_invoice"/>
+    <menuitem id="menu_vintraxo_vendor_bills"
+              name="Bills"
+              parent="menu_vintraxo_vendors_dropdown"
+              action="account.action_move_in_invoice"
+              sequence="10"/>
+    <menuitem id="menu_vintraxo_vendor_refunds"
+              name="Vendor Refunds"
+              parent="menu_vintraxo_vendors_dropdown"
+              action="account.action_move_in_refund_type"
+              sequence="20"/>
+    <menuitem id="menu_vintraxo_vendor_payments"
+              name="Payments"
+              parent="menu_vintraxo_vendors_dropdown"
+              action="account.action_account_payments_payable"
+              sequence="30"/>
+
+    <menuitem id="menu_vintraxo_banking_dropdown"
+              name="Banking"
+              parent="menu_vintraxo_accounting_root"
+              sequence="25"
+              groups="account.group_account_user,account.group_account_manager"/>
+    <menuitem id="menu_vintraxo_bank_statements"
+              name="Bank Statements"
+              parent="menu_vintraxo_banking_dropdown"
+              action="account.action_bank_statement_tree"
+              sequence="10"/>
+    <menuitem id="menu_vintraxo_internal_transfers"
+              name="Internal Transfers"
+              parent="menu_vintraxo_banking_dropdown"
+              action="account.action_account_payments_transfer"
+              sequence="20"/>
+    <menuitem id="menu_vintraxo_reconciliation_models"
+              name="Reconciliation Models"
+              parent="menu_vintraxo_banking_dropdown"
+              action="account.action_account_reconcile_model"
+              sequence="30"/>
+
+    <menuitem id="menu_vintraxo_accounting_setup_dropdown"
+              name="Accounting Setup"
+              parent="menu_vintraxo_accounting_root"
+              sequence="35"
+              groups="account.group_account_manager"/>
+    <menuitem id="menu_vintraxo_journals"
+              name="Journals"
+              parent="menu_vintraxo_accounting_setup_dropdown"
+              action="account.action_account_journal_form"
+              sequence="10"/>
+    <menuitem id="menu_vintraxo_taxes"
+              name="Taxes"
+              parent="menu_vintraxo_accounting_setup_dropdown"
+              action="account.action_tax_form"
+              sequence="20"/>
+    <menuitem id="menu_vintraxo_payment_terms"
+              name="Payment Terms"
+              parent="menu_vintraxo_accounting_setup_dropdown"
+              action="account.action_payment_term_form"
+              sequence="30"/>
+
+    <menuitem id="menu_vintraxo_entries_dropdown"
+              name="Journal Entries"
+              parent="menu_vintraxo_accounting_root"
+              sequence="20"/>
+
+    <menuitem id="menu_vintraxo_journal_entries"
+              name="Journal Entries"
+              parent="menu_vintraxo_entries_dropdown"
+              action="action_vintraxo_journal_entries"
+              sequence="10"/>
+
+    <menuitem id="menu_vintraxo_journal_items"
+              name="Journal Items"
+              parent="menu_vintraxo_entries_dropdown"
+              action="action_vintraxo_journal_items"
+              sequence="20"/>
+    <menuitem id="menu_vintraxo_reports"
+              name="Reports"
+              parent="menu_vintraxo_accounting_root"
+              sequence="30"
+              groups="account.group_account_readonly,account.group_account_invoice"/>
+</odoo>

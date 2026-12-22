@@ -1,0 +1,556 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_financial_dashboard
+msgid "Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: vintraxo_accounting
+#: model:ir.module.module,shortdesc:base.module_vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_accounting_root
+msgid "VintraXo Accounting"
+msgstr "محاسبة فنتراكسو"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_overview
+msgid "Financial Overview"
+msgstr "نظرة عامة مالية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_income
+msgid "Income Dashboard"
+msgstr "لوحة الدخل"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_balance
+msgid "Balance Sheet Dashboard"
+msgstr "لوحة الميزانية العمومية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_cash_flow
+msgid "Cash Flow Dashboard"
+msgstr "لوحة التدفقات النقدية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_ratios
+msgid "Ratios Dashboard"
+msgstr "لوحة النسب المالية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_trial_balance
+msgid "Trial Balance Dashboard"
+msgstr "لوحة ميزان المراجعة"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_income_chart
+msgid "Monthly Income and Expenses"
+msgstr "الدخل والمصروفات الشهرية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_cash_flow_chart
+msgid "Cash Flow by Category"
+msgstr "التدفقات النقدية حسب التصنيف"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_dashboard_position_chart
+msgid "Financial Position by Account Type"
+msgstr "المركز المالي حسب نوع الحساب"
+
+#. module: vintraxo_accounting
+msgid "Income statement trend"
+msgstr "اتجاه قائمة الدخل"
+
+#. module: vintraxo_accounting
+msgid "Balance sheet composition"
+msgstr "مكونات الميزانية العمومية"
+
+#. module: vintraxo_accounting
+msgid "Cash flow by activity"
+msgstr "التدفقات النقدية حسب النشاط"
+
+#. module: vintraxo_accounting
+msgid "Liquidity and leverage"
+msgstr "السيولة والرافعة المالية"
+
+#. module: vintraxo_accounting
+msgid "Debit and credit comparison"
+msgstr "مقارنة المدين والدائن"
+
+#. module: vintraxo_accounting
+msgid "FINANCIAL OVERVIEW"
+msgstr "نظرة عامة مالية"
+
+#. module: vintraxo_accounting
+msgid "YEAR TO DATE"
+msgstr "من بداية السنة حتى تاريخه"
+
+#. module: vintraxo_accounting
+msgid "AS OF TODAY"
+msgstr "حتى اليوم"
+
+#. module: vintraxo_accounting
+msgid "AT A GLANCE"
+msgstr "ملخص سريع"
+
+#. module: vintraxo_accounting
+msgid "POSTED ENTRIES"
+msgstr "القيود المرحلة"
+
+#. module: vintraxo_accounting
+msgid "Cash and Bank"
+msgstr "النقد والبنوك"
+
+#. module: vintraxo_accounting
+msgid "Current Assets"
+msgstr "الأصول المتداولة"
+
+#. module: vintraxo_accounting
+msgid "Current Liabilities"
+msgstr "الالتزامات المتداولة"
+
+#. module: vintraxo_accounting
+msgid "Revenue"
+msgstr "الإيرادات"
+
+#. module: vintraxo_accounting
+msgid "Expenses"
+msgstr "المصروفات"
+
+#. module: vintraxo_accounting
+msgid "Net Profit"
+msgstr "صافي الربح"
+
+#. module: vintraxo_accounting
+msgid "Income and cash flow overview"
+msgstr "ملخص الدخل والتدفقات النقدية"
+
+#. module: vintraxo_accounting
+msgid "Operating Cash Flow"
+msgstr "التدفق النقدي التشغيلي"
+
+#. module: vintraxo_accounting
+msgid "Investing Cash Flow"
+msgstr "التدفق النقدي الاستثماري"
+
+#. module: vintraxo_accounting
+msgid "Financing Cash Flow"
+msgstr "التدفق النقدي التمويلي"
+
+#. module: vintraxo_accounting
+msgid "Based on posted journal entries"
+msgstr "بناءً على قيود اليومية المرحلة"
+
+#. module: vintraxo_accounting
+msgid "Report Dashboards"
+msgstr "لوحات التقارير"
+
+#. module: vintraxo_accounting
+msgid "Open Report"
+msgstr "فتح التقرير"
+
+#. module: vintraxo_accounting
+msgid "IFRS 18 Statement"
+msgstr "قائمة IFRS 18"
+
+#. module: vintraxo_accounting
+msgid "Open IFRS 18 Statement"
+msgstr "فتح قائمة IFRS 18"
+
+#. module: vintraxo_accounting
+msgid "Open Profit and Loss"
+msgstr "فتح قائمة الأرباح والخسائر"
+
+#. module: vintraxo_accounting
+msgid "Total Assets"
+msgstr "إجمالي الأصول"
+
+#. module: vintraxo_accounting
+msgid "Total Liabilities"
+msgstr "إجمالي الالتزامات"
+
+#. module: vintraxo_accounting
+msgid "Equity"
+msgstr "حقوق الملكية"
+
+#. module: vintraxo_accounting
+msgid "Operating"
+msgstr "تشغيلي"
+
+#. module: vintraxo_accounting
+msgid "Investing"
+msgstr "استثماري"
+
+#. module: vintraxo_accounting
+msgid "Financing"
+msgstr "تمويلي"
+
+#. module: vintraxo_accounting
+msgid "Total Debit"
+msgstr "إجمالي المدين"
+
+#. module: vintraxo_accounting
+msgid "Total Credit"
+msgstr "إجمالي الدائن"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_financial_ratios
+msgid "Financial Ratios"
+msgstr "النسب المالية"
+
+#. module: vintraxo_accounting
+msgid "Ratio Group"
+msgstr "مجموعة النسب"
+
+#. module: vintraxo_accounting
+msgid "Ratio"
+msgstr "النسبة"
+
+#. module: vintraxo_accounting
+msgid "Formula"
+msgstr "المعادلة"
+
+#. module: vintraxo_accounting
+msgid "Value"
+msgstr "القيمة"
+
+#. module: vintraxo_accounting
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: vintraxo_accounting
+msgid "Liquidity"
+msgstr "السيولة"
+
+#. module: vintraxo_accounting
+msgid "Profitability"
+msgstr "الربحية"
+
+#. module: vintraxo_accounting
+msgid "Efficiency"
+msgstr "الكفاءة"
+
+#. module: vintraxo_accounting
+msgid "Solvency"
+msgstr "الملاءة المالية"
+
+#. module: vintraxo_accounting
+msgid "Current Ratio"
+msgstr "نسبة التداول"
+
+#. module: vintraxo_accounting
+msgid "Quick Ratio"
+msgstr "نسبة السيولة السريعة"
+
+#. module: vintraxo_accounting
+msgid "Cash Ratio"
+msgstr "نسبة النقدية"
+
+#. module: vintraxo_accounting
+msgid "Working Capital"
+msgstr "رأس المال العامل"
+
+#. module: vintraxo_accounting
+msgid "Gross Profit Margin"
+msgstr "هامش مجمل الربح"
+
+#. module: vintraxo_accounting
+msgid "Operating Profit Margin"
+msgstr "هامش الربح التشغيلي"
+
+#. module: vintraxo_accounting
+msgid "Net Profit Margin"
+msgstr "هامش صافي الربح"
+
+#. module: vintraxo_accounting
+msgid "Return on Assets"
+msgstr "العائد على الأصول"
+
+#. module: vintraxo_accounting
+msgid "Return on Equity"
+msgstr "العائد على حقوق الملكية"
+
+#. module: vintraxo_accounting
+msgid "EBITDA Margin"
+msgstr "هامش الأرباح قبل الفوائد والضرائب والإهلاك والاستهلاك"
+
+#. module: vintraxo_accounting
+msgid "Total Asset Turnover"
+msgstr "معدل دوران إجمالي الأصول"
+
+#. module: vintraxo_accounting
+msgid "Receivables Turnover"
+msgstr "معدل دوران الذمم المدينة"
+
+#. module: vintraxo_accounting
+msgid "Days Sales Outstanding"
+msgstr "أيام التحصيل"
+
+#. module: vintraxo_accounting
+msgid "Inventory Turnover"
+msgstr "معدل دوران المخزون"
+
+#. module: vintraxo_accounting
+msgid "Payables Turnover"
+msgstr "معدل دوران الذمم الدائنة"
+
+#. module: vintraxo_accounting
+msgid "Days Payable Outstanding"
+msgstr "أيام السداد"
+
+#. module: vintraxo_accounting
+msgid "Debt to Equity"
+msgstr "نسبة الدين إلى حقوق الملكية"
+
+#. module: vintraxo_accounting
+msgid "Debt to Assets"
+msgstr "نسبة الدين إلى الأصول"
+
+#. module: vintraxo_accounting
+msgid "Equity Ratio"
+msgstr "نسبة حقوق الملكية"
+
+#. module: vintraxo_accounting
+msgid "Cash Flow Method"
+msgstr "طريقة التدفقات النقدية"
+
+#. module: vintraxo_accounting
+msgid "Operating Activities"
+msgstr "الأنشطة التشغيلية"
+
+#. module: vintraxo_accounting
+msgid "Cash Flow Summary"
+msgstr "ملخص التدفقات النقدية"
+
+#. module: vintraxo_accounting
+msgid "Investing Activities"
+msgstr "الأنشطة الاستثمارية"
+
+#. module: vintraxo_accounting
+msgid "Financing Activities"
+msgstr "الأنشطة التمويلية"
+
+#. module: vintraxo_accounting
+msgid "Net cash from operating activities"
+msgstr "صافي النقد من الأنشطة التشغيلية"
+
+#. module: vintraxo_accounting
+msgid "Net cash from investing activities"
+msgstr "صافي النقد من الأنشطة الاستثمارية"
+
+#. module: vintraxo_accounting
+msgid "Net cash from financing activities"
+msgstr "صافي النقد من الأنشطة التمويلية"
+
+#. module: vintraxo_accounting
+msgid "Net change from classified activities"
+msgstr "صافي التغير من الأنشطة المصنفة"
+
+#. module: vintraxo_accounting
+msgid "Indirect Method"
+msgstr "الطريقة غير المباشرة"
+
+#. module: vintraxo_accounting
+msgid "Direct Method"
+msgstr "الطريقة المباشرة"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_ifrs_profit_loss
+msgid "IFRS 18 Statement of Profit or Loss"
+msgstr "قائمة الربح أو الخسارة وفق المعيار الدولي IFRS 18"
+
+#. module: vintraxo_accounting
+msgid "Account / Subtotal"
+msgstr "الحساب / الإجمالي الفرعي"
+
+#. module: vintraxo_accounting
+msgid "Operating profit"
+msgstr "الربح التشغيلي"
+
+#. module: vintraxo_accounting
+msgid "Profit before financing and income taxes"
+msgstr "الربح قبل التمويل وضرائب الدخل"
+
+#. module: vintraxo_accounting
+msgid "Profit before income taxes"
+msgstr "الربح قبل ضرائب الدخل"
+
+#. module: vintraxo_accounting
+msgid "Profit from continuing operations"
+msgstr "الربح من العمليات المستمرة"
+
+#. module: vintraxo_accounting
+msgid "Profit for the period"
+msgstr "ربح الفترة"
+
+#. module: vintraxo_accounting
+msgid "Cash Reconciliation"
+msgstr "تسوية النقد"
+
+#. module: vintraxo_accounting
+msgid "Unclassified or excluded cash movement"
+msgstr "حركة نقدية غير مصنفة أو مستبعدة"
+
+#. module: vintraxo_accounting
+msgid "Cash and cash equivalents at beginning"
+msgstr "النقد وما يعادله في بداية الفترة"
+
+#. module: vintraxo_accounting
+msgid "Cash and cash equivalents at end"
+msgstr "النقد وما يعادله في نهاية الفترة"
+
+#. module: vintraxo_accounting
+msgid "Change in cash and cash equivalents"
+msgstr "التغير في النقد وما يعادله"
+
+#. module: vintraxo_accounting
+msgid "No non-zero values to plot for this company."
+msgstr "لا توجد قيم غير صفرية لرسمها لهذه الشركة."
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_customers_dropdown
+msgid "Customers"
+msgstr "العملاء"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_customer_invoices
+msgid "Invoices"
+msgstr "الفواتير"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_customer_credit_notes
+msgid "Credit Notes"
+msgstr "الإشعارات الدائنة"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_customer_payments
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_vendor_payments
+msgid "Payments"
+msgstr "المدفوعات"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_vendors_dropdown
+msgid "Vendors"
+msgstr "الموردون"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_vendor_bills
+msgid "Bills"
+msgstr "فواتير الموردين"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_vendor_refunds
+msgid "Vendor Refunds"
+msgstr "مرتجعات الموردين"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_banking_dropdown
+msgid "Banking"
+msgstr "الخدمات المصرفية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_bank_statements
+msgid "Bank Statements"
+msgstr "كشوف الحسابات البنكية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_internal_transfers
+msgid "Internal Transfers"
+msgstr "التحويلات الداخلية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_reconciliation_models
+msgid "Reconciliation Models"
+msgstr "نماذج التسوية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_accounting_setup_dropdown
+msgid "Accounting Setup"
+msgstr "إعدادات المحاسبة"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_journals
+msgid "Journals"
+msgstr "اليوميات"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_taxes
+msgid "Taxes"
+msgstr "الضرائب"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_payment_terms
+msgid "Payment Terms"
+msgstr "شروط السداد"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_accounts_dropdown
+msgid "Accounts"
+msgstr "الحسابات"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_balance_sheet
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_balance_sheet_custom
+msgid "Balance Sheet"
+msgstr "الميزانية العمومية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_cash_flow
+msgid "Cash Flow Statement"
+msgstr "قائمة التدفقات النقدية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_chart_of_accounts
+msgid "Chart of Accounts"
+msgstr "دليل الحسابات"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_general_ledger
+msgid "General Ledger"
+msgstr "دفتر الأستاذ العام"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_import_accounts
+msgid "Import Accounts"
+msgstr "استيراد الحسابات"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_entries_dropdown
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_journal_entries
+msgid "Journal Entries"
+msgstr "قيود اليومية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_journal_items
+msgid "Journal Items"
+msgstr "بنود اليومية"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_new_account
+msgid "New Account"
+msgstr "حساب جديد"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_partner_ledger
+msgid "Partner Ledger"
+msgstr "دفتر الأستاذ للشركاء"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_profit_loss
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_profit_loss_custom
+msgid "Profit and Loss"
+msgstr "الأرباح والخسائر"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_reports
+msgid "Reports"
+msgstr "التقارير"
+
+#. module: vintraxo_accounting
+#: model:ir.ui.menu,name:vintraxo_accounting.menu_vintraxo_trial_balance_report
+msgid "Trial Balance"
+msgstr "ميزان المراجعة"

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_account_form_vintraxo_reporting" model="ir.ui.view">
+        <field name="name">account.account.form.vintraxo.reporting.classification</field>
+        <field name="model">account.account</field>
+        <field name="inherit_id" ref="account.view_account_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='account_type']" position="after">
+                <field name="vintraxo_ifrs_category"
+                       invisible="account_type not in ('income', 'income_other', 'expense', 'expense_depreciation', 'expense_direct_cost')"
+                       groups="account.group_account_manager"/>
+                <field name="vintraxo_cash_flow_category"
+                       groups="account.group_account_manager"/>
+                <field name="vintraxo_is_inventory"
+                       invisible="account_type != 'asset_current'"
+                       groups="account.group_account_manager"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_account_list_vintraxo_reporting" model="ir.ui.view">
+        <field name="name">account.account.list.vintraxo.reporting.classification</field>
+        <field name="model">account.account</field>
+        <field name="inherit_id" ref="account.view_account_list"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='account_type']" position="after">
+                <field name="vintraxo_ifrs_category" optional="hide"
+                       groups="account.group_account_manager"/>
+                <field name="vintraxo_cash_flow_category" optional="hide"
+                       groups="account.group_account_manager"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

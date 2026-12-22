@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_vintraxo_trial_balance_wizard,vintraxo.trial.balance.wizard,model_vintraxo_trial_balance_wizard,account.group_account_readonly,1,1,1,1
+access_vintraxo_trial_balance_line,vintraxo.trial.balance.line,model_vintraxo_trial_balance_line,account.group_account_readonly,1,0,1,1
+access_vintraxo_trial_balance_wizard_invoice,vintraxo.trial.balance.wizard.invoice,model_vintraxo_trial_balance_wizard,account.group_account_invoice,1,1,1,1
+access_vintraxo_trial_balance_line_invoice,vintraxo.trial.balance.line.invoice,model_vintraxo_trial_balance_line,account.group_account_invoice,1,0,1,1
